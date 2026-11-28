@@ -48,5 +48,6 @@ def segment_human_thermal(image_path):
     cv2.imwrite("thermal_mask.png", cleaned_mask)
     cv2.imwrite("thermal_human_boundary.png", boundary_img)
     print("Thermal segmentation processing complete.")
+
 # Run example (replace with your thermal file)
 segment_human_thermal("person.jpg")
